@@ -8,7 +8,7 @@
     "@popperjs/core": "^2.10.2",
     "bootstrap": "^5.3.3",
     "browser-image-compression": "^2.0.2",
-    "esbuild": "^0.25.0",
+    "esbuild": "^0.28.1",
     "sass": "^1.83.0",
     "typescript": "^4.6.3"
   },
